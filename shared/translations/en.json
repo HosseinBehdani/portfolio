@@ -69,8 +69,8 @@
     },
     "about": {
         "title": "About Me",
-        "paragraph1": "My interest in programming started with a curiosity to build and learn, which gradually led me into web development. Today, I focus on front-end development and enjoy creating modern, responsive, and user-friendly interfaces.",
-        "paragraph2": "I work with TypeScript, React, Next, and Angular. This website is where I share my projects, experiences, and learning journey while improving my skills through new challenges."
+        "paragraph1": "My passion for programming began with curiosity to build and learn, which led me into web development. Today, I focus on front end and enjoy crafting modern, responsive interfaces.",
+        "paragraph2": "I work with TypeScript, React, Next.js, and Angular. This website is where I share my projects, experiences, and learning journey, and every new challenge is a chance to grow."
     },
     "status": {
         "title": "My Status",
@@ -176,7 +176,7 @@
         "email": "Email",
         "phone": "Phone",
         "location": "Location",
-        "locationValue": "Birjand, Iran",
+        "locationValue": "Tehran, Iran",
         "linkedin": "LinkedIn",
         "github": "GitHub",
         "nameLabel": "Name",

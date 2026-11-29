@@ -2,22 +2,22 @@
     {
         "id": "html",
         "name": "HTML",
-        "level": 4
+        "level": 5
     },
     {
         "id": "css",
         "name": "CSS",
-        "level": 4
+        "level": 5
     },
     {
         "id": "bootstrap",
         "name": "Bootstrap",
-        "level": 4
+        "level": 5
     },
     {
         "id": "tailwind",
         "name": "Tailwind",
-        "level": 4
+        "level": 5
     },
     {
         "id": "javascript",
@@ -27,7 +27,7 @@
     {
         "id": "typescript",
         "name": "TypeScript",
-        "level": 3
+        "level": 4
     },
     {
         "id": "jquery",
@@ -37,17 +37,17 @@
     {
         "id": "angular",
         "name": "Angular",
-        "level": 3
+        "level": 4
     },
     {
         "id": "react",
         "name": "React",
-        "level": 3
+        "level": 4
     },
     {
         "id": "nextjs",
         "name": "Next",
-        "level": 3
+        "level": 4
     },
     {
         "id": "java",
@@ -57,21 +57,21 @@
     {
         "id": "rest-api",
         "name": "REST API",
-        "level": 3
+        "level": 4
     },
     {
         "id": "figma",
         "name": "Figma",
-        "level": 4
+        "level": 5
     },
     {
         "id": "git",
         "name": "Git",
-        "level": 4
+        "level": 5
     },
     {
         "id": "github",
         "name": "GitHub",
-        "level": 4
+        "level": 5
     }
 ]

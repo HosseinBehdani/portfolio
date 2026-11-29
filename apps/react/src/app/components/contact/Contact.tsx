@@ -188,8 +188,8 @@ export default function Contact() {
                                 <span className="block text-xs sm:text-sm text-slate-500 dark:text-slate-400">
                                     {copy.phone}
                                 </span>
-                                <a href="tel:+989038025430" dir="ltr" className="block text-sm sm:text-base font-medium text-slate-700 dark:text-white">
-                                    {toLocaleNumber('09038025430')}
+                                <a href="tel:+989902763024" dir="ltr" className="block text-sm sm:text-base font-medium text-slate-700 dark:text-white">
+                                    {toLocaleNumber('09902763024')}
                                 </a>
                             </div>
                         </div>

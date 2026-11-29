@@ -1,7 +1,5 @@
-
 import { CommonModule } from '@angular/common';
 import { Component, inject } from '@angular/core';
-
 import { socials } from '@portfolio/data';
 import { LanguageService } from '../../services/language.service';
 
@@ -22,17 +20,9 @@ export class HeroComponent {
         return this.languageService.translations;
     }
 
-    get resumeUrl(): string {
-        return this.languageService.language() === 'fa'
-            ? '/resume/Hossein-Behdani-Resume-fa.pdf'
-            : '/resume/Hossein-Behdani-Resume-en.pdf';
-    }
+    readonly resumeFileName = 'Hossein Behdani.pdf';
 
-    get resumeFileName(): string {
-        return this.languageService.language() === 'fa'
-            ? 'Hossein-Behdani-Resume-fa.pdf'
-            : 'Hossein-Behdani-Resume-en.pdf';
-    }
+    readonly resumeUrl = `/resume/${encodeURIComponent(this.resumeFileName)}`;
 
     socials = socials;
 

@@ -126,7 +126,7 @@ export class SeoService {
             email: 'mailto:behdanihosain@gmail.com',
             address: {
                 '@type': 'PostalAddress',
-                addressLocality: 'Birjand',
+                addressLocality: 'Tehran',
                 addressCountry: 'IR'
             },
             sameAs: [

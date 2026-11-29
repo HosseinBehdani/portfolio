@@ -53,23 +53,23 @@ function NextIcon() {
 
 function AngularIcon() {
     return <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 600 600" className="size-10 sm:size-11 md:size-12 lg:size-13 xl:size-14 drop-shadow-[0_0_12px_rgba(228,0,53,0.8)]">
-    <defs>
-        <linearGradient id="angular-gradient-a" x1="14227.8" x2="55401" y1="54557.5" y2="34991.3" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#E40035" />
-            <stop offset=".2" stopColor="#F60A48" />
-            <stop offset=".4" stopColor="#F20755" />
-            <stop offset=".5" stopColor="#DC087D" />
-            <stop offset=".7" stopColor="#9717E7" />
-            <stop offset="1" stopColor="#6C00F5" />
-        </linearGradient>
-        <linearGradient id="angular-gradient-b" x1="12409.1" x2="40564.6" y1="7234.5" y2="39352.1" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#FF31D9" />
-            <stop offset="1" stopColor="#FF5BE1" stopOpacity="0" />
-        </linearGradient>
-    </defs>
-    <path fill="url(#angular-gradient-a)" d="M583.4 100 563 421.4 367.3 0zM448 515.6 300 600l-147.9-84.4 30.1-72.9h235.6zM300 160l77.5 188.3h-155zM36.8 421.4 16.6 100 232.7 0z" />
-    <path fill="url(#angular-gradient-b)" d="M583.4 100 563 421.4 367.3 0zM448 515.6 300 600l-147.9-84.4 30.1-72.9h235.6zM300 160l77.5 188.3h-155zM36.8 421.4 16.6 100 232.7 0z" />
-</svg>
+        <defs>
+            <linearGradient id="angular-gradient-a" x1="14227.8" x2="55401" y1="54557.5" y2="34991.3" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#E40035" />
+                <stop offset=".2" stopColor="#F60A48" />
+                <stop offset=".4" stopColor="#F20755" />
+                <stop offset=".5" stopColor="#DC087D" />
+                <stop offset=".7" stopColor="#9717E7" />
+                <stop offset="1" stopColor="#6C00F5" />
+            </linearGradient>
+            <linearGradient id="angular-gradient-b" x1="12409.1" x2="40564.6" y1="7234.5" y2="39352.1" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#FF31D9" />
+                <stop offset="1" stopColor="#FF5BE1" stopOpacity="0" />
+            </linearGradient>
+        </defs>
+        <path fill="url(#angular-gradient-a)" d="M583.4 100 563 421.4 367.3 0zM448 515.6 300 600l-147.9-84.4 30.1-72.9h235.6zM300 160l77.5 188.3h-155zM36.8 421.4 16.6 100 232.7 0z" />
+        <path fill="url(#angular-gradient-b)" d="M583.4 100 563 421.4 367.3 0zM448 515.6 300 600l-147.9-84.4 30.1-72.9h235.6zM300 160l77.5 188.3h-155zM36.8 421.4 16.6 100 232.7 0z" />
+    </svg>
 }
 
 function SocialIcon({ id }: { id: string }) {
@@ -90,8 +90,8 @@ function SocialIcon({ id }: { id: string }) {
 function Hero() {
     const { language, translations } = useLanguage();
     const directionClass = language === 'fa' ? 'lg:translate-x-24' : 'lg:-translate-x-24';
-    const resumeFileName = language === 'fa' ? 'Hossein-Behdani-Resume-fa.pdf' : 'Hossein-Behdani-Resume-en.pdf';
-    const resumeUrl = `/resume/${resumeFileName}`;
+    const resumeFileName = 'Hossein Behdani.pdf';
+    const resumeUrl = `/resume/${encodeURIComponent(resumeFileName)}`;
 
     return (
         <section id="home" className="py-5 flex items-center justify-center scroll-mt-25 lg:scroll-mt-22">

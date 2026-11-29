@@ -60,6 +60,16 @@
                 },
                 "serve": {
                     "builder": "@angular/build:dev-server",
+                    "options": {
+                        "prebundle": {
+                            "exclude": [
+                                "@portfolio/data",
+                                "@portfolio/translations",
+                                "@portfolio/types",
+                                "@portfolio/utils"
+                            ]
+                        }
+                    },
                     "configurations": {
                         "production": {
                             "buildTarget": "angular:build:production"
