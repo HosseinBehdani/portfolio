@@ -119,7 +119,7 @@
                 "name": "Java",
                 "year": 2026,
                 "logo": "assets/images/dotinschool.webp",
-                "credentialUrl": "#"
+                "credentialUrl": "/assets/certificates/dotin-java.pdf"
             },
             {
                 "name": "Java Intermediate",
