@@ -8,8 +8,8 @@
         "watch": "pnpm -w sync:assets && ng build --watch --configuration development",
         "test": "ng test",
         "typecheck": "tsc --noEmit -p tsconfig.app.json",
-        "serve:prod": "npx --yes serve dist/angular/browser -l 4173",
-        "lighthouse": "npx --yes lighthouse http://127.0.0.1:4173 --only-categories=performance,accessibility,best-practices,seo --preset=desktop --chrome-flags=\"--headless --no-sandbox\" --output=html,json --output-path=./lighthouse-report --quiet"
+        "serve:prod": "pnpm -w preview:local",
+        "lighthouse": "npx --yes lighthouse http://127.0.0.1:5000/angular/ --only-categories=performance,accessibility,best-practices,seo --preset=desktop --chrome-flags=\"--headless --no-sandbox\" --output=html,json --output-path=./lighthouse-report --quiet"
     },
     "private": true,
     "packageManager": "pnpm@10.34.5",

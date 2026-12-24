@@ -1,54 +1,56 @@
 # Portfolio
 
-A multi-framework portfolio built with Angular, React, and Next.js.
+The same bilingual (FA/EN) portfolio, built three times: Angular, React, and Next.js.
 
-## Architecture
+Live: https://portfolio-one-teal-25.vercel.app
 
-This project uses a Monorepo architecture with shared:
+| App     | Path        | Folder         |
+| ------- | ----------- | -------------- |
+| Angular | `/angular/` | `apps/angular` |
+| React   | `/react/`   | `apps/react`   |
+| Next.js | `/next/`    | `apps/next`    |
 
-- Data
-- Translations
-- TypeScript Types
-- Assets
-- Design System
-- Design Tokens
+Angular is the primary version: `/` redirects to it, and the other two set it as canonical.
 
-## Applications
+## Structure
 
-- Angular — current implementation
-- React — same shared packages
-- Next.js — same shared packages
+A pnpm monorepo. All apps share the packages in `shared/`: data, translations, types, utils, design system, and assets.
 
-React and Next.js should import content from `@portfolio/data` and `@portfolio/translations`, types from `@portfolio/types`, and styles from `@portfolio/design-system/theme`, `@portfolio/design-system/typography`, and `@portfolio/design-system/fonts`. Run `pnpm sync:assets` so each app serves fonts and images from `/assets`.
+## Getting started
 
-## Scripts
+Requires Node.js 22 and pnpm 10.
 
 ```bash
-pnpm sync:assets      # copy shared fonts/images into each app
-pnpm typecheck        # shared types + data + Angular
-pnpm build            # production Angular build
-pnpm ng               # Angular dev server
+pnpm install
+pnpm sync:assets   # copy shared assets into each app
 ```
 
-## Release checklist (Angular)
+## Development
 
-1. Confirm production URL in `apps/angular/src/index.html`, `SeoService` (`SITE_URL`), `public/robots.txt`, and `public/sitemap.xml`.
-2. Run `pnpm typecheck` and `pnpm build`.
-3. Serve the build (`pnpm --filter angular serve:prod` or host `dist/angular/browser`).
-4. Serve the build, then run Lighthouse:
-   ```bash
-   pnpm --filter angular serve:prod
-   # in another terminal:
-   pnpm lighthouse
-   ```
-5. Verify `robots.txt`, `sitemap.xml`, Open Graph preview, favicon, and language/theme persistence.
-6. Re-submit the sitemap in Google Search Console after the final domain is set.
+| Command      | App     | URL                            |
+| ------------ | ------- | ------------------------------ |
+| `pnpm ng`    | Angular | http://localhost:4200/angular/ |
+| `pnpm react` | React   | http://localhost:5173/react/   |
+| `pnpm next`  | Next.js | http://localhost:3000/next/    |
 
-### Latest local Lighthouse (desktop, production build)
+## Quality checks
 
-| Category | Score |
-|----------|-------|
-| Performance | 92 |
-| Accessibility | 100 |
-| Best Practices | 96 |
-| SEO | 100 |
+```bash
+pnpm typecheck
+pnpm test
+```
+
+GitHub Actions runs both, plus a production build, on every push to `main` and on pull requests.
+
+## Production
+
+```bash
+pnpm build:production   # build all three apps into dist/deploy
+pnpm preview:local      # http://localhost:5000
+```
+
+Vercel uses the same build command (see `vercel.json`).
+
+## Lighthouse (Angular)
+
+Run `pnpm preview:local` in one terminal, then `pnpm lighthouse` in another. Reports are written to `apps/angular/` and are ignored by Git.

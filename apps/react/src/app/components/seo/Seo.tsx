@@ -5,6 +5,7 @@ import useLanguage from '../../providers/language/useLanguage';
 
 const SITE_URL = 'https://portfolio-one-teal-25.vercel.app';
 const APP_URL = `${SITE_URL}/react/`;
+const CANONICAL_URL = `${SITE_URL}/angular/`;
 const OG_IMAGE_URL = `${SITE_URL}/assets/images/My%20photo%20hero.webp`;
 
 function Seo() {
@@ -63,7 +64,7 @@ function Seo() {
         setMeta('meta[name="twitter:description"]', 'content', meta.ogDescription);
         setMeta('meta[name="twitter:image"]', 'content', OG_IMAGE_URL);
 
-        setCanonical(APP_URL);
+        setCanonical(CANONICAL_URL);
 
         const structuredData = {
             '@context': 'https://schema.org',

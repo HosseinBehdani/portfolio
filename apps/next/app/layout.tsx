@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     applicationName: 'Hossein Behdani Portfolio',
 
     alternates: {
-        canonical: '/next/'
+        canonical: '/angular/'
     },
 
     icons: {
