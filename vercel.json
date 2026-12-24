@@ -4,6 +4,11 @@
     "outputDirectory": "dist/deploy",
     "redirects": [
         {
+            "source": "/next",
+            "destination": "/next/",
+            "permanent": true
+        },
+        {
             "source": "/",
             "destination": "/angular/",
             "permanent": true

@@ -1,0 +1,32 @@
+{
+    "name": "@portfolio/next-app",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "pnpm --dir ../.. preview:local",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@portfolio/data": "workspace:*",
+        "@portfolio/design-system": "workspace:*",
+        "@portfolio/translations": "workspace:*",
+        "@portfolio/types": "workspace:*",
+        "@portfolio/utils": "workspace:*",
+        "aos": "^2.3.4",
+        "next": "16.4.6",
+        "react": "19.3.1",
+        "react-dom": "19.3.1"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "4.3.3",
+        "@types/aos": "^3.0.8",
+        "@types/node": "^26.6.6",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
+        "tailwindcss": "4.3.3",
+        "typescript": "6.0.3"
+    }
+}

@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "@portfolio/design-system/theme";
+@import "@portfolio/design-system/typography";
+@import "@portfolio/design-system/fonts";
+@import "aos/dist/aos.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+    color-scheme: light;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    font-family: "Vazirmatn", sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    scroll-behavior: smooth;
+}
+
+html[lang="en"] {
+    font-family: "Inter", sans-serif;
+}
+
+html.dark {
+    color-scheme: dark;
+    background-color: #050816;
+    color: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F8FAFC;
+    color: #0F172A;
+}
+
+html.dark body {
+    background-color: #050816;
+    color: #FFFFFF;
+}
+
+:focus-visible {
+    outline: 2px solid rgb(147, 51, 247);
+    outline-offset: 2px;
+}
+
+.skip-link {
+    position: absolute;
+    inset-inline-start: 1rem;
+    top: 1rem;
+    z-index: 200;
+    transform: translateY(-160%);
+    border-radius: 0.5rem;
+    background: #7c3aed;
+    color: #fff;
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

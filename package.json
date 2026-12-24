@@ -13,9 +13,12 @@
         "build": "pnpm --filter angular build",
         "build:angular": "pnpm --filter angular build",
         "build:react": "pnpm --filter @portfolio/react-app build",
-        "build:production": "pnpm build:angular && pnpm build:react && pnpm prepare:deploy",
+        "build:production": "pnpm build:angular && pnpm build:react && pnpm build:next && pnpm prepare:deploy",
         "typecheck": "pnpm --filter @portfolio/types typecheck && pnpm --filter @portfolio/data typecheck && pnpm --filter angular typecheck",
-        "lighthouse": "pnpm --filter angular lighthouse"
+        "lighthouse": "pnpm --filter angular lighthouse",
+        "next": "pnpm --filter @portfolio/next-app dev",
+        "build:next": "pnpm --filter @portfolio/next-app build",
+        "typecheck:next": "pnpm --filter @portfolio/next-app typecheck"
     },
     "devDependencies": {
         "sharp": "^0.35.5"

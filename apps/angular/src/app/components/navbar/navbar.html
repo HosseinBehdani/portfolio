@@ -27,12 +27,14 @@
                 </svg>
             </a>
             <span class="w-px h-6 bg-black/20 dark:bg-white/20" aria-hidden="true"></span>
-            <span title="Next.js - Coming soon" class="flex cursor-not-allowed items-center justify-center rounded-lg text-black/40 opacity-40 dark:text-white/40 lg:size-8 xl:size-10">
-                <span class="sr-only">Next.js - Coming soon</span>
-                <svg class="lg:size-7 xl:size-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 600 600" aria-hidden="true">
-                    <path fill="currentColor" d="M466.6 549.5A300.1 300.1 0 0 1 0 300C0 134.4 134.4 0 300 0a300.1 300.1 0 0 1 198.3 525L230.5 180H180v239.9h40.4V231.3zM383.3 336l40 51.5V180h-40z"/>
+
+            <a [href]="nextAppUrl" aria-label="Next.js" title="Next.js" class="group flex items-center justify-center rounded-lg text-black dark:text-white transition-all duration-300 ease-out hover:bg-black/5 dark:hover:bg-white/10 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(0,0,0,0.2)] dark:hover:shadow-[0_0_20px_rgba(255,255,255,0.2)] lg:size-8 xl:size-10">
+                <span class="sr-only">Next.js</span>
+                <svg class="lg:size-7 xl:size-8 transition-all duration-300 group-hover:scale-110" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 600 600" aria-hidden="true">
+                    <path d="M466.6 549.5A300.1 300.1 0 0 1 0 300C0 134.4 134.4 0 300 0a300.1 300.1 0 0 1 198.3 525L230.5 180H180v239.9h40.4V231.3zM383.3 336l40 51.5V180h-40z"/>
                 </svg>
-            </span>
+            </a>
+
             <span class="w-px h-6 bg-black/20 dark:bg-white/20" aria-hidden="true"></span>
             <span title="Angular - نسخه فعلی" class="relative lg:size-8 xl:size-10 flex items-center justify-center rounded-lg text-[#DD0031] bg-fuchsia-500/10 shadow-[0_0_16px_rgba(208,0,232,0.18)] cursor-default transition-all duration-300 after:content-[''] after:absolute after:-bottom-1.5 after:left-1/2 after:-translate-x-1/2 after:size-1.5 after:rounded-full after:bg-fuchsia-500 after:shadow-[0_0_8px_rgba(208,0,232,0.8)]">
                 <span class="sr-only">Angular - نسخه فعلی</span>
@@ -84,4 +86,4 @@
         </svg>
     </button>
 </nav>
-<app-mobile-menu [isOpen]="isMobileMenuOpen" [reactAppUrl]="reactAppUrl" (closeMenu)="closeMobileMenu()"></app-mobile-menu>
+<app-mobile-menu [isOpen]="isMobileMenuOpen" [reactAppUrl]="reactAppUrl" [nextAppUrl]="nextAppUrl" (closeMenu)="closeMobileMenu()"></app-mobile-menu>

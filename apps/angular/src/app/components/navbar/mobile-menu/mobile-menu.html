@@ -166,14 +166,20 @@
                     <circle cx="12" cy="12" r="1.5" fill="currentColor" />
                 </svg>
             </a>
-            <span title="Next.js - به‌زودی"
-                class="flex h-14 flex-1 items-center justify-center rounded-xl border backdrop-blur text-slate-400 dark:text-slate-500 opacity-40 cursor-not-allowed bg-gray-100 dark:bg-white/5 border-gray-200 dark:border-white/10">
-                <span class="sr-only">Next.js - به‌زودی</span>
-                <svg class="size-8" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 600 600"
-                    aria-hidden="true">
+
+            <a [href]="nextAppUrl" aria-label="Next.js" title="Next.js"
+                class="flex h-14 flex-1 items-center justify-center rounded-xl border backdrop-blur text-gray-900 dark:text-white transition-all duration-300 hover:border-black/20 dark:hover:border-white/20 hover:bg-black/5 dark:hover:bg-white/10 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(0,0,0,0.15)] dark:hover:shadow-[0_0_20px_rgba(255,255,255,0.15)]"
+                [class.bg-white/5]="themeService.theme() === 'dark'"
+                [class.border-white/10]="themeService.theme() === 'dark'"
+                [class.bg-gray-100]="themeService.theme() === 'light'"
+                [class.border-gray-200]="themeService.theme() === 'light'">
+                <span class="sr-only">Next.js</span>
+                <svg class="size-8 transition-transform duration-300 hover:scale-110" xmlns="http://www.w3.org/2000/svg"
+                    fill="currentColor" viewBox="0 0 600 600" aria-hidden="true">
                     <path d="M466.6 549.5A300.1 300.1 0 0 1 0 300C0 134.4 134.4 0 300 0a300.1 300.1 0 0 1 198.3 525L230.5 180H180v239.9h40.4V231.3zM383.3 336l40 51.5V180h-40z" />
                 </svg>
-            </span>
+            </a>
+
             <span title="Angular - نسخه فعلی"
                 class="relative flex h-14 flex-1 items-center justify-center rounded-xl border border-fuchsia-500/50 bg-fuchsia-500/10 backdrop-blur text-[#D000E8] shadow-[0_0_20px_rgba(208,0,232,0.2)] cursor-default after:absolute after:bottom-1 after:size-1.5 after:rounded-full after:bg-fuchsia-500 after:shadow-[0_0_8px_rgba(208,0,232,0.8)]">
                 <span class="sr-only">Angular - نسخه فعلی</span>

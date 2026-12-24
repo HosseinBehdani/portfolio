@@ -50,7 +50,7 @@ const server = createServer((req, res) => {
         return;
     }
 
-    if (pathname === '/angular' || pathname === '/react') {
+    if (pathname === '/angular' || pathname === '/react' || pathname === '/next') {
         res.writeHead(301, { Location: `${pathname}/` });
         res.end();
         return;
@@ -109,4 +109,5 @@ server.listen(port, () => {
     console.log(`Local production preview is running: http://localhost:${port}`);
     console.log(`Angular: http://localhost:${port}/angular/`);
     console.log(`React:   http://localhost:${port}/react/`);
+    console.log(`Next.js: http://localhost:${port}/next/`);
 });

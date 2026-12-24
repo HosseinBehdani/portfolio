@@ -7,6 +7,7 @@ const stagingDir = path.join(root, 'dist', 'deploy-staging');
 
 const angularBuild = path.join(deployDir, 'angular', 'browser');
 const reactBuild = path.join(deployDir, 'react');
+const nextBuild = path.join(root, 'apps', 'next', 'out');
 const sharedAssets = path.join(root, 'shared', 'assets');
 
 function ensureExists(target, label) {
@@ -34,6 +35,7 @@ function copyFileIfExists(source, destination) {
 
 ensureExists(angularBuild, 'Angular production build');
 ensureExists(reactBuild, 'React production build');
+ensureExists(nextBuild, 'Next.js static export');
 ensureExists(sharedAssets, 'Shared assets');
 
 fs.rmSync(stagingDir, {
@@ -47,6 +49,7 @@ fs.mkdirSync(stagingDir, {
 
 copyDirectory(angularBuild, path.join(stagingDir, 'angular'));
 copyDirectory(reactBuild, path.join(stagingDir, 'react'));
+copyDirectory(nextBuild, path.join(stagingDir, 'next'));
 copyDirectory(sharedAssets, path.join(stagingDir, 'assets'));
 
 const rootFiles = [
@@ -91,4 +94,5 @@ fs.renameSync(stagingDir, deployDir);
 console.log('Deployment directory prepared successfully.');
 console.log(`Angular: ${path.join(deployDir, 'angular')}`);
 console.log(`React: ${path.join(deployDir, 'react')}`);
+console.log(`Next.js: ${path.join(deployDir, 'next')}`);
 console.log(`Shared assets: ${path.join(deployDir, 'assets')}`);

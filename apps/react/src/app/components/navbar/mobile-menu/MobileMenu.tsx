@@ -9,6 +9,7 @@ interface MobileMenuProps {
     isOpen: boolean;
     onClose: () => void;
     angularAppUrl: string;
+    nextAppUrl: string;
 }
 
 const navigationItems = [...navigation.items].sort((a, b) => a.order - b.order);
@@ -50,7 +51,7 @@ function CloseIcon() {
     );
 }
 
-function MobileMenu({ isOpen, onClose, angularAppUrl }: MobileMenuProps) {
+function MobileMenu({ isOpen, onClose, angularAppUrl, nextAppUrl }: MobileMenuProps) {
     const { language, translations, changeLanguage } = useLanguage();
     const { theme, setTheme } = useTheme();
     const panelRef = useRef<HTMLElement>(null);
@@ -244,7 +245,7 @@ function MobileMenu({ isOpen, onClose, angularAppUrl }: MobileMenuProps) {
                         aria-pressed={theme === 'light'}
                     >
                         <svg xmlns="http://www.w3.org/2000/svg" className="size-5 text-amber-500" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true">
-                            <path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z" />
+                            <path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0-8-16Z" />
                         </svg>
                         <span>{translations.theme.light}</span>
                     </button>
@@ -281,15 +282,17 @@ function MobileMenu({ isOpen, onClose, angularAppUrl }: MobileMenuProps) {
                             <circle cx="12" cy="12" r="1.5" fill="currentColor" />
                         </svg>
                     </span>
-                    <span
-                        title="Next.js - به‌زودی"
-                        className="flex h-14 flex-1 items-center justify-center rounded-xl border backdrop-blur text-slate-400 dark:text-slate-500 opacity-40 cursor-not-allowed bg-gray-100 dark:bg-white/5 border-gray-200 dark:border-white/10"
+                    <a
+                        href={nextAppUrl}
+                        aria-label="Next.js"
+                        title="Next.js"
+                        className={`flex h-14 flex-1 items-center justify-center rounded-xl border backdrop-blur text-gray-900 dark:text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(0,0,0,0.15)] dark:hover:shadow-[0_0_20px_rgba(255,255,255,0.15)] ${theme === 'dark' ? 'bg-white/5 border-white/10' : 'bg-gray-100 border-gray-200'}`}
                     >
-                        <span className="sr-only">Next.js - به‌زودی</span>
-                        <svg className="size-8" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 600 600" aria-hidden="true">
+                        <span className="sr-only">Next.js</span>
+                        <svg className="size-8 transition-transform duration-300 hover:scale-110" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 600 600" aria-hidden="true">
                             <path d="M466.6 549.5A300.1 300.1 0 0 1 0 300C0 134.4 134.4 0 300 0a300.1 300.1 0 0 1 198.3 525L230.5 180H180v239.9h40.4V231.3zM383.3 336l40 51.5V180h-40z" />
                         </svg>
-                    </span>
+                    </a>
                     <a
                         href={angularAppUrl}
                         aria-label="Angular"

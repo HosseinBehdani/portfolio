@@ -4,7 +4,7 @@ import type { TranslationKey } from '@portfolio/types';
 import { ThemeService } from '../../services/theme.service';
 import { LanguageService, Language } from '../../services/language.service';
 import { MobileMenuComponent } from './mobile-menu/mobile-menu';
-import { reactAppUrl } from './framework-links';
+import { reactAppUrl, nextAppUrl } from './framework-links';
 
 @Component({
     selector: 'app-navbar',
@@ -18,9 +18,13 @@ import { reactAppUrl } from './framework-links';
 export class NavbarComponent {
     readonly themeService = inject(ThemeService);
     readonly languageService = inject(LanguageService);
+
     readonly reactAppUrl = reactAppUrl;
+    readonly nextAppUrl = nextAppUrl;
+
     isChangingLanguage = false;
     isMobileMenuOpen = false;
+
     navigationItems = navigation.items.sort(
         (a, b) => a.order - b.order
     );
