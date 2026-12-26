@@ -21,9 +21,30 @@ function devAssetsRewrite(): Plugin {
     };
 }
 
+function rootAssetPreloads(): Plugin {
+    return {
+        name: 'root-asset-preloads',
+        apply: 'build',
+        transformIndexHtml: {
+            order: 'post',
+            handler(html) {
+                return html
+                    .replace(
+                        `href="${BASE}assets/fonts/vazirmatn/Vazirmatn-Variable.woff2"`,
+                        'href="/assets/fonts/vazirmatn/Vazirmatn-Variable.woff2"'
+                    )
+                    .replace(
+                        `href="${BASE}assets/images/My photo hero.webp"`,
+                        'href="/assets/images/My photo hero.webp"'
+                    );
+            }
+        }
+    };
+}
+
 export default defineConfig({
     base: BASE,
-    plugins: [react(), devAssetsRewrite()],
+    plugins: [react(), devAssetsRewrite(), rootAssetPreloads()],
     build: {
         outDir: '../../dist/deploy/react',
         emptyOutDir: true

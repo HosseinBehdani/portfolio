@@ -60,7 +60,7 @@ function Projects() {
                                 key={project.id}
                                 className="h-full flex flex-col overflow-hidden rounded-md border-2 border-[#12345A] dark:border-[#1D4F7A] bg-transparent"
                             >
-                                <div className="w-full aspect-[19/9] overflow-hidden">
+                                <div className="w-full aspect-[2.18/1] overflow-hidden">
                                     <img
                                         src={project.image}
                                         alt={project.alt}

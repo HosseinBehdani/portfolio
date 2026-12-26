@@ -43,7 +43,7 @@ function Projects() {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3 md:gap-3.5 lg:gap-4 py-3 sm:py-3.5 md:py-4 lg:py-4">
                         {projects.map((project) => (
                             <article key={project.title} className="h-full flex flex-col overflow-hidden rounded-md border-2 border-[#12345A] dark:border-[#1D4F7A] bg-transparent">
-                                <div className="w-full aspect-[19/9] overflow-hidden">
+                                <div className="w-full aspect-[2.18/1] overflow-hidden">
                                     <img src={project.image} alt={project.alt} className="w-full h-full object-cover" width="800" height="366" />
                                 </div>
                                 <div className="flex-1 grid grid-rows-[minmax(0,1fr)_auto_auto] p-2 sm:p-2.5 md:p-2.5 lg:p-3">
